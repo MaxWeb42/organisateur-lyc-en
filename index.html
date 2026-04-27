@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+    <html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>L'organisateur pour lycéen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+       
+
+<div class="container">
+     <h1>📚 Mon organisateur</h1>
+
+<button onclick="logout()">Déconnexion</button>
+
+     <div id="login">
+    <h2>Connexion</h2>
+    <input type="text" id="user" placeholder="Ton prénom">
+    <button onclick="login()">Entrer</button>
+</div>
+<div id="app" style="display:none;"></div>
+
+<div class="stats">
+    <div>📚 Total : <span id="total">0</span></div>
+    <div>✅ Faits : <span id="faits">0</span></div>
+    <div>⏳ Restants : <span id="restants">0</span></div>
+    <div>📈 Réussite : <span id="pourcentage">0%</span></div>
+</div>
+
+<div class="chart-container">
+    <canvas id="statsChart"></canvas>
+</div>
+
+<select id="filtreMatiere" onchange="filtrer()">
+    <option value="Toutes">Toutes les matières</option>
+    <option value="Maths">Maths</option>
+    <option value="Français">Français</option>
+    <option value="Physique">Physique</option>
+    <option value="Anglais">Anglais</option>
+</select>
+
+<select id="matiereInput">
+    <option value="Maths">Maths</option>
+    <option value="Français">Français</option>
+    <option value="Physique">Physique</option>
+    <option value="Anglais">Anglais</option>
+</select>
+
+    <div class="input-zone">
+        <input type="text" id="devoirInput" placeholder="Ajouter un devoir">
+        <input type="date" id="dateInput">
+        <button onclick="ajouterDevoir()">Ajouter</button>
+    </div>
+
+    <ul id="liste"></ul>
+
+   <div class="timer">
+    <h2>⏱️ Timer de révision</h2>
+    <div id="temps">25:00</div>
+
+         <div class="timer-buttons">
+            <button onclick="demarrer()">▶️</button>
+            <button onclick="pause()">⏸️</button>
+            <button onclick="reset()">🔄</button>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+    </html>

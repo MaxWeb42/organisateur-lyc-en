@@ -1,0 +1,138 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.input-zone {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+ul {
+    margin-top: 20px;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+span {
+    cursor: pointer;
+}
+
+.fait {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li button {
+    background: red;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.timer {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f1f1f1;
+    border-radius: 15px;
+}
+
+#temps {
+    font-size: 40px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.timer-buttons button {
+    margin: 5px;
+    font-size: 18px;
+}
+
+li[data-matiere="Maths"] {
+    border-left: 5px solid blue;
+}
+
+li[data-matiere="Français"] {
+    border-left: 5px solid red;
+}
+
+li[data-matiere="Physique"] {
+    border-left: 5px solid green;
+}
+
+li[data-matiere="Anglais"] {
+    border-left: 5px solid purple;
+}
+
+#login {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.stats div {
+    background: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.chart-container {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
